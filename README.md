@@ -456,6 +456,7 @@ Some links also show how popular they are, as counted in December 2026. "Points"
 - [The four big risks](https://www.svpg.com/four-big-risks/) - Marty Cagan on what to check before you build something. (2017)
 - [Opportunity solution trees](https://www.producttalk.org/opportunity-solution-trees/) - A way to connect product ideas to a goal. (2023)
 - [Do things that don't scale](https://paulgraham.com/ds.html) - Paul Graham on the manual work behind early growth.
+- [SaaS Launch Checklist](https://github.com/ckgiri/saas-launch-checklist) - What to check before, during and after a launch, in plain English. By the author of this list. *(GitHub)*
 - [A guide to seed fundraising](https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising) - Y Combinator. *(investor)*
 - [The product-market fit framework](https://sequoiacap.com/article/pmf-framework) - Sequoia on three types of product-market fit. *(investor)* (2024)
 

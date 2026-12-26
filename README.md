@@ -238,17 +238,24 @@ Every link has a short note, so you can decide if it is worth your time before y
 
 ## Tools
 
-Labels: **open source** means you can use the project without a paid plan, though many also sell a hosted version. Everything else is commercial. Tools are listed in alphabetical order. A place on the list is not a recommendation to buy, so compare at least two.
+Each license was read from the project's GitHub repository in December 2026. Check it again before you rely on it.
+
+- **open source** - The project has an open source license. Many also sell a hosted version.
+- **open core** - The main part is open source, and some features need a paid license.
+- **source available** - You can read and run the code, but the license limits competing use.
+- No label - A commercial product, a website or a method.
+
+Tools are listed in alphabetical order. A place on the list is not a recommendation to buy, so compare at least two.
 
 ### AI coding agents
 
-- [Aider](https://aider.chat/) - Pair programming with AI in the terminal. **open source**
+- [Aider](https://aider.chat/) - Pair programming with AI in the terminal. **open source** (Apache-2.0)
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's coding agent for the terminal and editor.
-- [Codex](https://openai.com/codex/) - OpenAI's coding agent.
+- [Codex](https://openai.com/codex/) - OpenAI's coding agent. **open source** (Apache-2.0, command line tool only)
 - [Cursor](https://cursor.com/) - A code editor built around AI agents.
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's agent for the terminal. **open source**
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's agent for the terminal. **open source** (Apache-2.0)
 - [GitHub Copilot](https://github.com/features/copilot) - AI help in the editor, terminal and pull requests.
-- [OpenCode](https://opencode.ai/) - A coding agent that works with models from many providers. **open source**
+- [OpenCode](https://opencode.ai/) - A coding agent that works with models from many providers. **open source** (MIT)
 
 ### AI code review
 
@@ -257,81 +264,81 @@ Labels: **open source** means you can use the project without a paid plan, thoug
 
 ### Building AI features
 
-- [AI SDK](https://ai-sdk.dev/) - A TypeScript toolkit for AI apps, from Vercel. **open source**
-- [LangGraph](https://github.com/langchain-ai/langgraph) - A framework for agents that run over many steps. **open source**
-- [LiteLLM](https://github.com/BerriAI/litellm) - One gateway for many model providers, with cost tracking. **open source**
+- [AI SDK](https://ai-sdk.dev/) - A TypeScript toolkit for AI apps, from Vercel. **open source** (Apache-2.0)
+- [LangGraph](https://github.com/langchain-ai/langgraph) - A framework for agents that run over many steps. **open source** (MIT)
+- [LiteLLM](https://github.com/BerriAI/litellm) - One gateway for many model providers, with cost tracking. **open core** (MIT)
 - [OpenRouter](https://openrouter.ai/) - One hosted API for models from many providers.
-- [pgvector](https://github.com/pgvector/pgvector) - Vector search inside Postgres, so you may not need a separate database. **open source**
+- [pgvector](https://github.com/pgvector/pgvector) - Vector search inside Postgres, so you may not need a separate database. **open source** (PostgreSQL License)
 
 ### Running models yourself
 
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs language models on ordinary hardware. **open source**
-- [Ollama](https://ollama.com/) - The easy way to try open models on a laptop. **open source**
-- [vLLM](https://github.com/vllm-project/vllm) - Serves models to many users at once. **open source**
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs language models on ordinary hardware. **open source** (MIT)
+- [Ollama](https://ollama.com/) - The easy way to try open models on a laptop. **open source** (MIT)
+- [vLLM](https://github.com/vllm-project/vllm) - Serves models to many users at once. **open source** (Apache-2.0)
 
 ### Testing and monitoring AI
 
 - [Braintrust](https://www.braintrust.dev/) - Evals and monitoring for AI products.
-- [Langfuse](https://github.com/langfuse/langfuse) - Traces, evals and prompt management. **open source**
-- [OpenAI Evals](https://github.com/openai/evals) - A framework and a collection of benchmarks. **open source**
-- [Promptfoo](https://github.com/promptfoo/promptfoo) - Tests prompts and agents, and compares models. **open source**
+- [Langfuse](https://github.com/langfuse/langfuse) - Traces, evals and prompt management. **open core** (MIT)
+- [OpenAI Evals](https://github.com/openai/evals) - A framework and a collection of benchmarks. **open source** (MIT)
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - Tests prompts and agents, and compares models. **open source** (MIT)
 
 ### AI safety and security
 
-- [garak](https://github.com/NVIDIA/garak) - Scans language models for weaknesses. **open source**
-- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Adds rules around what an AI application may say or do. **open source**
+- [garak](https://github.com/NVIDIA/garak) - Scans language models for weaknesses. **open source** (Apache-2.0)
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Adds rules around what an AI application may say or do. **open source** (Apache-2.0)
 
 ### Comparing AI models
 
 - [Arena](https://arena.ai/) - Rankings based on votes from users.
 - [Artificial Analysis](https://artificialanalysis.ai/) - Compares models on quality, price and speed.
-- [SWE-bench](https://www.swebench.com/) - Scores for solving real GitHub issues.
+- [SWE-bench](https://www.swebench.com/) - Scores for solving real GitHub issues. **open source** (MIT)
 
 ### Delivery and platform
 
-- [Argo CD](https://argo-cd.readthedocs.io/en/stable/) - Deploys to Kubernetes from Git. **open source**
-- [Backstage](https://backstage.io/) - A framework for developer portals, first built at Spotify. **open source**
+- [Argo CD](https://argo-cd.readthedocs.io/en/stable/) - Deploys to Kubernetes from Git. **open source** (Apache-2.0)
+- [Backstage](https://backstage.io/) - A framework for developer portals, first built at Spotify. **open source** (Apache-2.0)
 - [GitHub Actions](https://github.com/features/actions) - Build, test and deploy from GitHub.
-- [OpenTofu](https://opentofu.org/) - Infrastructure as code, a fork of Terraform. **open source**
-- [Pulumi](https://www.pulumi.com/) - Infrastructure as code in ordinary programming languages. **open source**
+- [OpenTofu](https://opentofu.org/) - Infrastructure as code, a fork of Terraform. **open source** (MPL-2.0)
+- [Pulumi](https://www.pulumi.com/) - Infrastructure as code in ordinary programming languages. **open source** (Apache-2.0)
 
 ### Monitoring
 
 - [Datadog](https://www.datadoghq.com/) - Hosted monitoring for most of the stack. Watch the bill as you grow.
-- [Grafana](https://grafana.com/oss/grafana/) - Dashboards for metrics, logs and traces. **open source**
+- [Grafana](https://grafana.com/oss/grafana/) - Dashboards for metrics, logs and traces. **open source** (AGPL-3.0)
 - [Honeycomb](https://www.honeycomb.io/) - Made for asking new questions about production.
-- [Prometheus](https://prometheus.io/) - Metrics and alerts. **open source**
-- [Sentry](https://sentry.io/) - Finds errors and slow requests in your application.
+- [Prometheus](https://prometheus.io/) - Metrics and alerts. **open source** (Apache-2.0)
+- [Sentry](https://sentry.io/) - Finds errors and slow requests in your application. **source available** (FSL-1.1)
 
 ### Feature flags and product data
 
-- [GrowthBook](https://www.growthbook.io/) - Feature flags and experiments on your own data warehouse. **open source**
-- [Metabase](https://www.metabase.com/) - Dashboards that people outside engineering can use. **open source**
-- [OpenFeature](https://openfeature.dev/) - A standard API, so you can change your flag provider later. **open source**
-- [PostHog](https://posthog.com/) - Product analytics, session replay and flags in one place.
-- [Unleash](https://www.getunleash.io/) - Feature flags that you can host yourself. **open source**
+- [GrowthBook](https://www.growthbook.io/) - Feature flags and experiments on your own data warehouse. **open core** (MIT)
+- [Metabase](https://www.metabase.com/) - Dashboards that people outside engineering can use. **open core** (AGPL-3.0)
+- [OpenFeature](https://openfeature.dev/) - A standard API, so you can change your flag provider later. **open source** (Apache-2.0)
+- [PostHog](https://posthog.com/) - Product analytics, session replay and flags in one place. **open core** (MIT)
+- [Unleash](https://www.getunleash.io/) - Feature flags that you can host yourself. **open core** (AGPL-3.0)
 
 ### Code and supply chain security
 
-- [Dependabot](https://github.com/dependabot) - Automatic dependency updates built into GitHub.
-- [Gitleaks](https://github.com/gitleaks/gitleaks) - Finds passwords and keys in Git. **open source**
-- [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks the security health of open source projects. **open source**
-- [Renovate](https://docs.renovatebot.com/) - Automatic dependency updates for many platforms. **open source**
-- [Semgrep](https://semgrep.dev/) - Scans source code for security problems.
-- [Trivy](https://github.com/aquasecurity/trivy) - Scans containers, code and cloud settings. **open source**
+- [Dependabot](https://github.com/dependabot) - Automatic dependency updates built into GitHub. **open source** (MIT)
+- [Gitleaks](https://github.com/gitleaks/gitleaks) - Finds passwords and keys in Git. **open source** (MIT)
+- [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks the security health of open source projects. **open source** (Apache-2.0)
+- [Renovate](https://docs.renovatebot.com/) - Automatic dependency updates for many platforms. **open source** (AGPL-3.0)
+- [Semgrep](https://semgrep.dev/) - Scans source code for security problems. **open core** (LGPL-2.1)
+- [Trivy](https://github.com/aquasecurity/trivy) - Scans containers, code and cloud settings. **open source** (Apache-2.0)
 - [Vanta](https://www.vanta.com/) - Helps collect evidence for SOC 2, ISO 27001 and similar audits.
-- [ZAP](https://www.zaproxy.org/) - Tests running web applications for weaknesses. **open source**
+- [ZAP](https://www.zaproxy.org/) - Tests running web applications for weaknesses. **open source** (Apache-2.0)
 
 ### Cost
 
 - [AWS Pricing Calculator](https://calculator.aws/) - Estimates before you build.
-- [Infracost](https://www.infracost.io/) - Shows the cost of an infrastructure change before you merge it.
-- [OpenCost](https://opencost.io/) - Cost of each workload in Kubernetes. **open source**
+- [Infracost](https://www.infracost.io/) - Shows the cost of an infrastructure change before you merge it. **open source** (Apache-2.0, command line tool only)
+- [OpenCost](https://opencost.io/) - Cost of each workload in Kubernetes. **open source** (Apache-2.0)
 - [Vantage](https://www.vantage.sh/) - Cost reports across several clouds.
 
 ### Engineering metrics
 
-- [Apache DevLake](https://devlake.apache.org/) - Collects delivery data from your tools. **open source**
+- [Apache DevLake](https://devlake.apache.org/) - Collects delivery data from your tools. **open source** (Apache-2.0)
 - [DX](https://getdx.com/) - Developer surveys combined with system data.
 - [LinearB](https://linearb.io/) - Delivery metrics and workflow automation.
 - [Swarmia](https://www.swarmia.com/) - Delivery metrics and team agreements.
@@ -340,11 +347,11 @@ Labels: **open source** means you can use the project without a paid plan, thoug
 
 - [C4 model](https://c4model.com/) - A simple way to draw software architecture at four levels.
 - [CoderPad](https://coderpad.io/) - Live coding interviews.
-- [endoflife.date](https://endoflife.date/) - Shows when each version of a product loses support.
-- [Excalidraw](https://excalidraw.com/) - Quick sketches on a shared whiteboard. **open source**
+- [endoflife.date](https://endoflife.date/) - Shows when each version of a product loses support. **open source** (MIT)
+- [Excalidraw](https://excalidraw.com/) - Quick sketches on a shared whiteboard. **open source** (MIT)
 - [Levels.fyi](https://www.levels.fyi/) - Salary data by company and level.
 - [Linear](https://linear.app/) - Issue tracking and planning.
-- [Mermaid](https://mermaid.js.org/) - Diagrams written as text, next to your code. **open source**
+- [Mermaid](https://mermaid.js.org/) - Diagrams written as text, next to your code. **open source** (MIT)
 
 ## Talks and videos
 

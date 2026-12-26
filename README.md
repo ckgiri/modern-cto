@@ -1,6 +1,6 @@
 # Modern CTO
 
-A curated list of articles, guides, talks, books and tools for CTOs and engineering leaders, with a focus on running a team in the age of AI.
+A curated list of articles, guides, talks, books, tools and certifications for CTOs and engineering leaders, with a focus on running a team in the age of AI.
 
 Every link has a short note, so you can decide if it is worth your time before you open it. A year in brackets shows when an article came out. Sources with something to sell are marked *(vendor)*, *(investor)* or *(consultancy)*.
 
@@ -18,6 +18,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 | "Should we build this or buy it?" | [AI is changing the build versus buy equation](https://www.cio.com/article/4250943/ai-is-changing-the-build-versus-buy-equation-are-cios-ready.html) |
 | "An investor wants to review our technology" | [How to prepare for technical due diligence](https://jellyfish.co/blog/prepare-for-technical-due-diligence/) |
 | "Which tools should we look at?" | [Tools](#tools) |
+| "Is a certification worth my time?" | [Certifications](#certifications) |
 
 ## Contents
 
@@ -45,12 +46,21 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Product, startups and fundraising](#product-startups-and-fundraising)
 - [Tools](#tools)
   - [AI coding agents](#ai-coding-agents)
+  - [Help for coding agents](#help-for-coding-agents)
+  - [AI app builders](#ai-app-builders)
   - [AI code review](#ai-code-review)
-  - [Building AI features](#building-ai-features)
+  - [Agent frameworks](#agent-frameworks)
+  - [AI workflows](#ai-workflows)
+  - [Model gateways](#model-gateways)
+  - [Vector search](#vector-search)
+  - [Hosted models](#hosted-models)
   - [Running models yourself](#running-models-yourself)
   - [Testing and monitoring AI](#testing-and-monitoring-ai)
   - [AI safety and security](#ai-safety-and-security)
+  - [Sandboxes and browsers for agents](#sandboxes-and-browsers-for-agents)
+  - [MCP servers](#mcp-servers)
   - [Comparing AI models](#comparing-ai-models)
+  - [AI for the whole company](#ai-for-the-whole-company)
   - [Delivery and platform](#delivery-and-platform)
   - [Monitoring](#monitoring)
   - [Feature flags and product data](#feature-flags-and-product-data)
@@ -58,6 +68,12 @@ Every link has a short note, so you can decide if it is worth your time before y
   - [Cost](#cost)
   - [Engineering metrics](#engineering-metrics)
   - [Planning, diagrams and hiring](#planning-diagrams-and-hiring)
+- [Certifications](#certifications)
+  - [CTO and leadership programs](#cto-and-leadership-programs)
+  - [AI certifications](#ai-certifications)
+  - [Cloud and platform certifications](#cloud-and-platform-certifications)
+  - [Security and privacy certifications](#security-and-privacy-certifications)
+  - [Architecture and process certifications](#architecture-and-process-certifications)
 - [Talks and videos](#talks-and-videos)
 - [Books](#books)
 - [Newsletters, blogs and podcasts](#newsletters-blogs-and-podcasts)
@@ -114,6 +130,14 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Agentic SDLC reading list](https://medium.com/data-science-collective/agentic-sdlc-strategic-reading-list-for-ctos-tech-leads-and-engineers-in-h1-2026-29fe06630e72) - Alex Honchar's reading list for CTOs, tech leads and engineers. *(Medium)* (2026)
 - [AI coding tools broke the engineering career ladder](https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder) - LeadDev on what happens to junior engineers when AI takes the junior work. (2026)
 - [AI Index](https://hai.stanford.edu/ai-index) - Stanford's yearly report on the state of AI, with data you can use in a board meeting.
+- [AI tooling for software engineers in 2026](https://newsletter.pragmaticengineer.com/p/ai-tooling-2026) - The Pragmatic Engineer's survey on which tools engineers use and like. *(partly paid)* (2026)
+- [AI coding agents: adoption trends](https://blog.jetbrains.com/research/2026/08/ai-coding-agent-adoption-2026/) - Survey data from JetBrains, which sells its own agent. *(vendor)* (2026)
+- [Agentic engineering patterns](https://simonwillison.net/guides/agentic-engineering-patterns/) - Simon Willison's guide to working well with coding agents.
+- [Harness engineering](https://openai.com/index/harness-engineering/) - An OpenAI engineer on building a product where agents write the code. *(vendor)*
+- [How Anthropic teams use Claude Code](https://claude.com/resources/articles/how-anthropic-teams-use-claude-code) - Examples from several departments. *(vendor)* (2025)
+- [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) - Much of it applies to other agents too. *(vendor)*
+- [Understanding spec-driven development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) - Kiro, Spec Kit and Tessl compared.
+- [Anthropic Economic Index](https://www.anthropic.com/economic-index) - Data on how people use Claude at work. *(vendor)*
 
 ## Building AI products
 
@@ -131,6 +155,18 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) - Anthropic on the engineering problems behind a real agent product. (2025)
 - [Production best practices](https://developers.openai.com/api/docs/guides/production-best-practices) - OpenAI's guide to scaling, security and cost.
 - [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) - Hugging Face's free course, good for a whole team.
+- [12-factor agents](https://github.com/humanlayer/12-factor-agents) - Principles for AI software that is good enough for customers. *(GitHub)*
+- [A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) - OpenAI's guide for product and engineering teams. *(vendor, PDF)*
+- [Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents) - Anthropic on designing the tools an agent calls. *(vendor)* (2025)
+- [Don't build multi-agents](https://cognition.com/blog/dont-build-multi-agents) - Cognition's opposing view. Read it next to the Anthropic article above. *(vendor)* (2025)
+- [Context rot](https://www.trychroma.com/research/context-rot) - Chroma's research on why more input can give worse answers. *(vendor)*
+- [Evaluating LLM evaluators](https://eugeneyan.com/writing/llm-evaluators/) - Eugene Yan reviews the research on AI graders. (2024)
+- [State of Agent Engineering](https://www.langchain.com/state-of-agent-engineering) - LangChain's survey of more than 1,100 professionals. *(vendor)*
+- [The rise of the AI engineer](https://latent.space/p/ai-engineer/) - The essay that made the job title popular. (2023)
+- [Prompt Engineering Guide](https://www.promptingguide.ai/) - A free reference on prompting methods.
+- [OpenAI Cookbook](https://github.com/openai/openai-cookbook) and [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Working code examples. *(GitHub)*
+- [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) - Jay Alammar explains how the models work, with pictures.
+- [DeepLearning.AI courses](https://www.deeplearning.ai/courses) - Short courses for engineers.
 
 ## AI security and regulation
 
@@ -143,6 +179,11 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Guidelines for secure AI system development](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) - From the UK's National Cyber Security Centre.
 - [Prompt injection posts](https://simonwillison.net/tags/prompt-injection/) - Simon Willison's running collection of real attacks and defences.
 - [AI Incident Database](https://incidentdatabase.ai/) - A record of cases where AI systems caused harm.
+- [Practical guidance for sandboxing agents](https://developer.nvidia.com/blog/practical-security-guidance-for-sandboxing-agentic-workflows-and-managing-execution-risk) - NVIDIA on limiting what a coding agent can reach. *(vendor)* (2026)
+- [AI coding agent horror stories](https://www.docker.com/blog/ai-coding-agent-horror-stories-security-risks/) - Docker collects real failures, such as deleted databases and leaked secrets. *(vendor)* (2026)
+- [MCP security best practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) - Known attacks on MCP and how to prevent them.
+- [OWASP AI Exchange](https://owaspai.org/) - A detailed guide to threats against AI and how to control them.
+- [NIST Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) - The NIST framework applied to generative AI. (2024)
 
 ## Hiring
 
@@ -348,7 +389,7 @@ Each license was read from the project's GitHub repository in December 2026. Che
 
 - **open source** - The project has an open source license. Many also sell a hosted version.
 - **open core** - The main part is open source, and some features need a paid license.
-- **source available** - You can read and run the code, but the license limits competing use.
+- **source available** - You can read and run the code, but the license limits some uses, such as selling it as your own service or removing the branding.
 - No label - A commercial product, a website or a method.
 
 Tools are listed in alphabetical order. A place on the list is not a recommendation to buy, so compare at least two.
@@ -356,49 +397,148 @@ Tools are listed in alphabetical order. A place on the list is not a recommendat
 ### AI coding agents
 
 - [Aider](https://aider.chat/) - Pair programming with AI in the terminal. **open source** (Apache-2.0)
+- [Amp](https://ampcode.com/) - A coding agent with shared spaces for teams.
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's coding agent for the terminal and editor.
 - [Codex](https://openai.com/codex/) - OpenAI's coding agent. **open source** (Apache-2.0, command line tool only)
 - [Cursor](https://cursor.com/) - A code editor built around AI agents.
+- [Devin](https://devin.ai/) - A cloud agent that works on tasks in parallel. Windsurf is now part of it.
+- [Factory](https://factory.com/) - Agents for coding, testing and deployment, aimed at larger companies.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's agent for the terminal. **open source** (Apache-2.0)
 - [GitHub Copilot](https://github.com/features/copilot) - AI help in the editor, terminal and pull requests.
+- [Goose](https://github.com/aaif-goose/goose) - A general agent for desktop and terminal that works with any model. **open source** (Apache-2.0)
+- [Jules](https://jules.google/) - Google's coding agent that works in the background.
+- [Junie](https://junie.jetbrains.com/) - The coding agent from JetBrains.
+- [Kiro](https://kiro.dev/) - Amazon's coding tool, which starts from a written specification.
 - [OpenCode](https://opencode.ai/) - A coding agent that works with models from many providers. **open source** (MIT)
+- [OpenHands](https://www.openhands.dev/) - A coding agent platform that you can run yourself. **open source** (MIT)
+- [Zed](https://zed.dev/) - A fast code editor with AI agents built in. **open source** (GPL-3.0)
+
+### Help for coding agents
+
+- [Context7](https://context7.com/) - Gives agents current documentation for the libraries you use.
+- [Sourcegraph](https://sourcegraph.com/) - Code search across very large codebases, for people and agents.
+- [Spec Kit](https://github.com/github/spec-kit) - GitHub's toolkit for writing the specification before the code. **open source** (MIT)
+
+### AI app builders
+
+- [Bolt](https://bolt.new/) - Builds websites and apps from a description.
+- [Replit](https://replit.com/) - Builds and hosts apps from a description.
+- [v0](https://v0.app/) - Vercel's builder for web apps and interfaces.
 
 ### AI code review
 
 - [CodeRabbit](https://www.coderabbit.ai/) - AI review and summaries for pull requests.
+- [Graphite](https://graphite.com/) - Code review for GitHub teams, with stacked pull requests.
 - [Greptile](https://www.greptile.com/) - AI review that uses the whole codebase as context.
+- [Qodo](https://www.qodo.ai/) - AI review with rules that your team can enforce.
 
-### Building AI features
+### Agent frameworks
 
+- [Agent Development Kit](https://adk.dev/) - Google's framework for agents. **open source** (Apache-2.0)
 - [AI SDK](https://ai-sdk.dev/) - A TypeScript toolkit for AI apps, from Vercel. **open source** (Apache-2.0)
+- [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) - Claude Code as a library, for building your own agents.
+- [CrewAI](https://crewai.com/) - A framework for several agents that work together. **open source** (MIT)
+- [DSPy](https://dspy.ai/) - Program and optimize prompts with code. **open source** (MIT)
 - [LangGraph](https://github.com/langchain-ai/langgraph) - A framework for agents that run over many steps. **open source** (MIT)
+- [LlamaIndex](https://www.llamaindex.ai/) - Connects language models to your documents. **open source** (MIT)
+- [Mastra](https://mastra.ai/) - Agents in TypeScript, with memory and monitoring. **open core** (Apache-2.0)
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Agents and workflows for Python and .NET. **open source** (MIT)
+- [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) - OpenAI's framework for agents. **open source** (MIT)
+- [Pydantic AI](https://pydantic.dev/docs/ai/overview/) - Agents in Python with checked types. **open source** (MIT)
+
+### AI workflows
+
+- [Dify](https://dify.ai/) - Build and manage AI agents in a visual editor. **source available** (modified Apache-2.0)
+- [n8n](https://n8n.io/) - Connects business systems, with AI steps. **source available** (Sustainable Use License)
+- [Temporal](https://temporal.io/) - Keeps long processes running through crashes, which suits long agent jobs. **open source** (MIT)
+
+### Model gateways
+
 - [LiteLLM](https://github.com/BerriAI/litellm) - One gateway for many model providers, with cost tracking. **open core** (MIT)
 - [OpenRouter](https://openrouter.ai/) - One hosted API for models from many providers.
+
+### Vector search
+
+- [Chroma](https://www.trychroma.com/) - Simple to start with. **open source** (Apache-2.0)
+- [Milvus](https://milvus.io/) - Built for very large collections. **open source** (Apache-2.0)
 - [pgvector](https://github.com/pgvector/pgvector) - Vector search inside Postgres, so you may not need a separate database. **open source** (PostgreSQL License)
+- [Pinecone](https://www.pinecone.io/) - A hosted service.
+- [Qdrant](https://qdrant.tech/) - A vector search engine written in Rust. **open source** (Apache-2.0)
+- [turbopuffer](https://turbopuffer.com/) - A hosted service that keeps data in low-cost object storage.
+- [Weaviate](https://weaviate.io/) - Vector and keyword search together. **open core** (BSD-3-Clause)
+
+### Hosted models
+
+- [Amazon Bedrock](https://aws.amazon.com/bedrock/) - Models from several companies inside AWS.
+- [Fireworks AI](https://fireworks.ai/) - Hosts and fine-tunes open models.
+- [Google Cloud Gemini platform](https://cloud.google.com/gemini/platform) - Google's AI platform, formerly Vertex AI.
+- [Groq](https://groq.com/) - Hosts open models with a focus on speed.
+- [Microsoft Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) - Models and agents inside Azure.
+- [Modal](https://modal.com/) - Runs your own AI code on rented GPUs.
+- [Together AI](https://www.together.ai/) - Hosts open models and rents GPU clusters.
 
 ### Running models yourself
 
+- [Hugging Face](https://huggingface.co/) - The largest collection of open models and datasets.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs language models on ordinary hardware. **open source** (MIT)
 - [Ollama](https://ollama.com/) - The easy way to try open models on a laptop. **open source** (MIT)
+- [Open WebUI](https://openwebui.com/) - A private chat interface for your company. **source available** (Open WebUI License)
+- [SGLang](https://github.com/sgl-project/sglang) - Fast model serving, an alternative to vLLM. **open source** (Apache-2.0)
 - [vLLM](https://github.com/vllm-project/vllm) - Serves models to many users at once. **open source** (Apache-2.0)
 
 ### Testing and monitoring AI
 
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Traces and evals that you can host yourself. **source available** (Elastic License 2.0)
 - [Braintrust](https://www.braintrust.dev/) - Evals and monitoring for AI products.
+- [DeepEval](https://github.com/confident-ai/deepeval) - Evals written like unit tests. **open source** (Apache-2.0)
+- [Inspect](https://inspect.aisi.org.uk/) - An eval framework from the UK AI Security Institute. **open source** (MIT)
 - [Langfuse](https://github.com/langfuse/langfuse) - Traces, evals and prompt management. **open core** (MIT)
+- [LangSmith](https://www.langchain.com/langsmith) - Traces and monitoring from the LangChain team.
+- [MLflow](https://mlflow.org/) - Tracking and evals for models and agents. **open source** (Apache-2.0)
 - [OpenAI Evals](https://github.com/openai/evals) - A framework and a collection of benchmarks. **open source** (MIT)
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Tests prompts and agents, and compares models. **open source** (MIT)
+- [Ragas](https://github.com/vibrantlabsai/ragas) - Evals for question answering over documents. **open source** (Apache-2.0)
 
 ### AI safety and security
 
 - [garak](https://github.com/NVIDIA/garak) - Scans language models for weaknesses. **open source** (Apache-2.0)
+- [Lakera](https://www.lakera.ai/) - A commercial filter against prompt injection and data leaks.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Adds rules around what an AI application may say or do. **open source** (Apache-2.0)
+- [Presidio](https://github.com/data-privacy-stack/presidio) - Finds and hides personal data before it reaches a model. **open source** (MIT)
+- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's toolkit for attacking your own AI system. **open source** (MIT)
+
+### Sandboxes and browsers for agents
+
+- [Browser Use](https://github.com/browser-use/browser-use) - Lets an agent use a web browser. **open source** (MIT)
+- [Daytona](https://www.daytona.io/) - Isolated environments for code written by AI.
+- [E2B](https://e2b.dev/) - An isolated machine for each agent. **open source** (Apache-2.0)
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Gives an agent a browser for testing. **open source** (Apache-2.0)
+
+### MCP servers
+
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) - Connects agents to GitHub. **open source** (MIT)
+- [MCP Registry](https://registry.modelcontextprotocol.io/) - The official list of servers.
+- [Reference servers](https://github.com/modelcontextprotocol/servers) - Examples to learn from. **open source** (MIT and Apache-2.0)
 
 ### Comparing AI models
 
+- [Aider leaderboards](https://aider.chat/docs/leaderboards/) - How well models edit code.
 - [Arena](https://arena.ai/) - Rankings based on votes from users.
 - [Artificial Analysis](https://artificialanalysis.ai/) - Compares models on quality, price and speed.
+- [Epoch AI](https://epoch.ai/) - Independent research on AI progress.
+- [LiveBench](https://livebench.ai/) - A benchmark designed so that models have not seen the answers.
+- [Models.dev](https://models.dev/) - Prices, limits and features of many models in one table.
+- [OpenRouter rankings](https://openrouter.ai/rankings) - Which models people use through OpenRouter.
 - [SWE-bench](https://www.swebench.com/) - Scores for solving real GitHub issues. **open source** (MIT)
+- [Terminal-Bench](https://www.tbench.ai/) - How well agents work in a terminal.
+
+### AI for the whole company
+
+- [ChatGPT Enterprise](https://chatgpt.com/business/enterprise/) - OpenAI's assistant with company controls.
+- [Claude](https://claude.com/product/overview) - Anthropic's assistant for work.
+- [Gemini Notebook](https://notebook.google/) - Answers questions from the sources you give it. Formerly NotebookLM.
+- [Glean](https://www.glean.com/) - Search and agents over your company's documents.
+- [Granola](https://www.granola.ai/) - AI notes for meetings.
 
 ### Delivery and platform
 
@@ -459,6 +599,60 @@ Tools are listed in alphabetical order. A place on the list is not a recommendat
 - [Linear](https://linear.app/) - Issue tracking and planning.
 - [Mermaid](https://mermaid.js.org/) - Diagrams written as text, next to your code. **open source** (MIT)
 
+## Certifications
+
+No certificate is required to be a CTO. They are most useful for closing a gap in your own knowledge, for your team's training budget, and when customers or partners ask for them. Check the price, renewal rules and exam version on the official page. Certifications for one vendor are marked *(vendor)*.
+
+- [Are AI certifications still worth it?](https://www.infoworld.com/article/4242723/are-ai-certifications-still-worth-it-what-changed-in-2026.html) - InfoWorld for people who take them and leaders who pay for them. (2026)
+
+### CTO and leadership programs
+
+- [Berkeley AI-Native CTO Program](https://executive.berkeley.edu/programs/ai-native-chief-technology-officer-program) - An executive program from UC Berkeley.
+- [CTO Academy](https://cto.academy/) - A "Digital MBA" for technology leaders. It is a private course and not a university degree.
+- [CGEIT](https://www.isaca.org/credentialing/cgeit) - ISACA's certification in the governance of company IT.
+
+### AI certifications
+
+- [AIGP](https://iapp.org/certify/aigp/) - AI governance, from the privacy organization IAPP. Not tied to a vendor.
+- [AWS Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) - The basics of AI, for people who do not build it. *(vendor)*
+- [AWS Certified Generative AI Developer](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) - Building production AI on AWS. *(vendor)*
+- [Claude certifications](https://www.pearsonvue.com/us/en/anthropic.html) - Anthropic's exams, open to companies in its partner network. *(vendor)*
+- [Google Cloud Generative AI Leader](https://cloud.google.com/learn/certification/generative-ai-leader) - How AI can change a business, for managers. *(vendor)*
+- [Google Cloud Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) - Building and running models. *(vendor)*
+- [ISACA AAIA](https://www.isaca.org/credentialing/aaia) - Auditing AI systems.
+- [ISACA AAISM](https://www.isaca.org/credentialing/aaism) - Managing AI security.
+- [Microsoft AI Business Professional](https://learn.microsoft.com/en-us/credentials/certifications/ai-business-professional/) - Using AI tools in office work. *(vendor)*
+- [NVIDIA certifications](https://www.nvidia.com/en-us/learn/certification/) - AI development and infrastructure. *(vendor)*
+
+### Cloud and platform certifications
+
+- [AWS Solutions Architect Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/) - Advanced design on AWS. *(vendor)*
+- [Azure Solutions Architect Expert](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/) - Advanced design on Azure. *(vendor)*
+- [Certified Kubernetes Administrator](https://www.cncf.io/training/certification/cka/) - Running Kubernetes, from the CNCF.
+- [Cloud Native Platform Engineering Associate](https://www.cncf.io/training/certification/cnpa/) - Platform engineering basics, from the CNCF.
+- [Databricks certifications](https://www.databricks.com/learn/training/certification) - Data and AI engineering. *(vendor)*
+- [FinOps certifications](https://learn.finops.org/) - Managing cloud cost, from the FinOps Foundation.
+- [Google Cloud Architect](https://cloud.google.com/learn/certification/cloud-architect) - Design on Google Cloud. *(vendor)*
+- [HashiCorp certifications](https://developer.hashicorp.com/certifications) - Terraform and other HashiCorp tools. *(vendor)*
+- [Linux Foundation catalog](https://training.linuxfoundation.org/certification-catalog/) - Linux, Kubernetes and open source certifications.
+
+### Security and privacy certifications
+
+- [CCSK](https://cloudsecurityalliance.org/education/ccsk) - Cloud security knowledge, with an open-book online exam.
+- [CCSP](https://www.isc2.org/certifications/ccsp) - Cloud security for experienced people, from ISC2.
+- [CIPT](https://iapp.org/certify/cipt/) - Privacy for people who build technology, from the IAPP.
+- [CISM](https://www.isaca.org/credentialing/cism) - Security management, from ISACA. The closest fit for a leader.
+- [CISSP](https://www.isc2.org/certifications/cissp) - Broad and well known, from ISC2.
+- [Security+](https://www.comptia.org/en-us/certifications/security/) - A first security certification for engineers, from CompTIA.
+
+### Architecture and process certifications
+
+- [iSAQB CPSA](https://www.isaqb.org/certifications/) - Software architecture, in several levels.
+- [ITIL](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1) - IT service management. More common in large companies.
+- [Professional Scrum Master I](https://www.scrum.org/assessments/professional-scrum-master-i-certification) - Scrum basics.
+- [SEI training](https://www.sei.cmu.edu/training/) - Architecture and security courses from Carnegie Mellon's Software Engineering Institute.
+- [TOGAF](https://www.opengroup.org/togaf) - Enterprise architecture. More common in large companies.
+
 ## Talks and videos
 
 - [How AI is changing the engineering leader's job](https://www.youtube.com/watch?v=2cGdwowJiSw) - Rob Zuber, CTO of CircleCI for nearly 12 years. *(YouTube)*
@@ -470,6 +664,8 @@ Tools are listed in alphabetical order. A place on the list is not a recommendat
 - [Getting real about managing up](https://kellanem.com/slides/managing_up/) - Kellan Elliott-McCrea. *(slides)*
 - [LeadDev on YouTube](https://www.youtube.com/@LeadDev) - Conference talks for engineering leaders. *(YouTube)*
 - [GOTO Conferences](https://www.youtube.com/@GOTO-) - Conference talks on software development. *(YouTube)*
+- [Software is changing (again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ) - Andrej Karpathy's keynote at AI Startup School. *(YouTube)* (2025)
+- [Deep dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) - Andrej Karpathy explains language models for a general audience. *(YouTube)*
 
 ## Books
 
@@ -503,6 +699,10 @@ Tools are listed in alphabetical order. A place on the list is not a recommendat
 - [Software Engineering Radio](https://se-radio.net/) - Long interviews on software engineering topics. *(podcast)*
 - [Software Engineering Daily](https://softwareengineeringdaily.com/) - Technical interviews. *(podcast)*
 - [Thoughtworks podcasts](https://www.thoughtworks.com/insights/podcasts/technology-podcasts) - Technology topics from working consultants. *(podcast)*
+- [One Useful Thing](https://www.oneusefulthing.org/) - Ethan Mollick on what AI means for work.
+- [The Batch](https://www.deeplearning.ai/the-batch/) - Weekly AI news from DeepLearning.AI.
+- [Import AI](https://importai.substack.com/) - Jack Clark's weekly newsletter on AI research.
+- [Interconnects](https://www.interconnects.ai/) - Nathan Lambert on how models are built. *(partly paid)*
 
 ## Communities
 
@@ -520,6 +720,8 @@ Tools are listed in alphabetical order. A place on the list is not a recommendat
 - [Engineer Manager](https://github.com/ryanburgess/engineer-manager) - Links for engineering managers. *(GitHub)*
 - [How They SRE](https://github.com/upgundecha/howtheysre) - How known companies run their systems. *(GitHub)*
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - Reliability resources. *(GitHub)*
+- [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - A large list of agents. *(GitHub)*
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Check each server before you use it. *(GitHub)*
 
 ## Contributing
 

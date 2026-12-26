@@ -4,6 +4,8 @@ A curated list of articles, guides, talks, books, podcasts, tools and certificat
 
 Every link has a short note, so you can decide if it is worth your time before you open it. A year in brackets shows when an article came out. Sources with something to sell are marked *(vendor)*, *(investor)* or *(consultancy)*.
 
+Some links also show how popular they are, as counted in December 2026. "Points" are votes on Hacker News, and "stars" are stars on GitHub. Many good links have no number, because nobody posted them there or the number was not checked.
+
 ## Start here
 
 | Your question | Read first |
@@ -103,6 +105,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Advice from First Round's CTO Unconference](https://review.firstround.com/the-best-advice-we-overheard-at-first-rounds-cto-unconference/) - Tactics collected from a meeting of more than 160 technical leaders. *(investor)* (2017)
 - [What to include in your CTO board update](https://www.swarmia.com/blog/cto-board-update/) - How to present engineering as risk and investment. *(vendor)* (2026)
 - [Elevating tech leadership in the boardroom](https://www.deloitte.com/us/en/insights/topics/leadership/elevating-tech-leadership-in-the-boardroom.html) - Deloitte on better conversations between boards and technology leaders. *(consultancy)* (2024)
+- [Your CTO should actually be technical](https://blog.southparkcommons.com/p/your-cto-should-actually-be-technical) - Aditya Agarwal on why engineering leaders also need to be strong engineers. (2022) *(600 points)*
 
 ## Strategy
 
@@ -115,6 +118,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Run less software](https://www.intercom.com/blog/run-less-software/) - Why Intercom keeps its technology stack small. (2018)
 - [Model, document and share](https://lethain.com/model-document-share/) - Will Larson on changing how a company works without giving orders. (2018)
 - [Strategy Letter V](https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/) - Joel Spolsky on why companies pay for open source software. (2002)
+- [Choose Boring Technology, the talk](https://boringtechnology.club/) - Dan McKinley's slides and notes. Good for showing to a team. *(1,357 points)*
 
 ## Build or buy
 
@@ -150,6 +154,14 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices) - Much of it applies to other agents too. *(vendor)*
 - [Understanding spec-driven development](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) - Kiro, Spec Kit and Tessl compared.
 - [Anthropic Economic Index](https://www.anthropic.com/economic-index) - Data on how people use Claude at work. *(vendor)*
+- [Where's the shovelware?](https://mikelovesrobots.substack.com/p/wheres-the-shovelware-why-ai-coding) - Mike Judge asks why claims about AI productivity do not show up as more software. (2025) *(770 points)*
+- [Vibe coding and agentic engineering are getting closer than I'd like](https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/) - Simon Willison on reviewing less of what agents write. (2026) *(787 points)*
+- [Vibe code is legacy code](https://blog.val.town/vibe-code) - Steve Krouse on why code that nobody understands is debt. (2025) *(758 points)*
+- [The AI coding trap](https://chrisloy.dev/post/2025/09/28/the-ai-coding-trap) - Chris Loy compares AI agents to fast junior developers. (2025) *(685 points)*
+- [A staff engineer's six weeks with Claude Code](https://www.sanity.io/engineering/first-attempt-will-be-95-garbage) - An honest report from Sanity, including the failed attempts. (2025) *(550 points)*
+- [How AI assistance impacts coding skills](https://www.anthropic.com/research/AI-assistance-coding-skills) - A trial with 52 developers, where delegating to AI lowered understanding. *(vendor)* (2026) *(482 points)*
+- [Agentic coding is a trap](https://larsfaye.com/articles/agentic-coding-is-a-trap) - Lars Faye on losing skills while agents do the work. (2026) *(463 points)*
+- [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/) - Reviewing code at the speed that agents write it. *(vendor)* (2026) *(488 points)*
 
 ## Building AI products
 
@@ -179,6 +191,16 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) and [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Working code examples. *(GitHub)*
 - [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/) - Jay Alammar explains how the models work, with pictures.
 - [DeepLearning.AI courses](https://www.deeplearning.ai/courses) - Short courses for engineers.
+- [Production RAG](https://blog.abdellatif.io/production-rag-processing-5m-documents) - What worked and what did not across more than five million documents. (2025) *(551 points)*
+- [Less capability, more reliability, please](https://www.sergey.fyi/articles/reliability-vs-capability) - Sergey Filimonov on what users want from AI agents. (2025) *(423 points)*
+- [How to build a coding agent](https://ghuntley.com/agent/) - Geoffrey Huntley's free workshop, in about 300 lines of code. (2025) *(472 points)*
+- [Exploiting AI agent benchmarks](https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/) - Berkeley researchers on why a high benchmark score can mislead you. (2026) *(588 points)*
+- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Microsoft's 21 free lessons. *(GitHub)* *(126k stars)*
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft's 18 free lessons on agents. *(GitHub)* *(84k stars)*
+- [LLM Course](https://github.com/mlabonne/llm-course) - Maxime Labonne's learning path, with notebooks. *(GitHub)* *(86k stars)*
+- [LLMs from scratch](https://github.com/rasbt/LLMs-from-scratch) - The code for Sebastian Raschka's book. *(GitHub)* *(111k stars)*
+- [AI Engineering resources](https://github.com/chiphuyen/aie-book) - Chip Huyen's notes and links for her book. *(GitHub)* *(19k stars)*
+- [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques) - Each method in its own notebook. *(GitHub)* *(31k stars)*
 
 ## AI security and regulation
 
@@ -196,6 +218,10 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [MCP security best practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) - Known attacks on MCP and how to prevent them.
 - [OWASP AI Exchange](https://owaspai.org/) - A detailed guide to threats against AI and how to control them.
 - [NIST Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) - The NIST framework applied to generative AI. (2024)
+- [Prompt injection: what's the worst that can happen?](https://simonwillison.net/2023/Apr/14/worst-that-can-happen/) - Simon Willison's clear introduction. A good link for non-specialists. (2023) *(462 points)*
+- [Anatomy of a frontier lab agent intrusion](https://huggingface.co/blog/agent-intrusion-technical-timeline) - Hugging Face's timeline of a July 2026 incident. (2026) *(469 points)*
+- [GitLost](https://noma.security/noma-labs/gitlost-how-we-tricked-githubs-ai-agent-into-leaking-private-repos) - How researchers made GitHub's AI agent leak private code. *(vendor)* (2026) *(541 points)*
+- [Data exfiltration from Slack AI](https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai-via) - A real prompt injection attack, step by step. *(vendor)* (2024) *(604 points)*
 
 ## Hiring
 
@@ -208,6 +234,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [The Hiring Post](https://sockpuppet.org/blog/2015/03/06/the-hiring-post/) - Why the usual interview fails, and how work-sample tests do better. (2015)
 - [Your hiring funnel](https://lethain.com/hiring-funnel/) - Will Larson on finding the weak step in your hiring process. (2018)
 - [Guide to Technical Recruiting and Hiring](https://www.holloway.com/g/technical-recruiting-hiring/preview) - Holloway's book-length guide. *(preview is free)* (2019)
+- [Lessons from 3,000 technical interviews](https://interviewing.io/blog/lessons-from-3000-technical-interviews) - What the data says about who does well. *(vendor)* (2016) *(692 points)*
+- [Hiring without whiteboards](https://github.com/poteto/hiring-without-whiteboards) - Companies with practical interviews, and how they run them. *(GitHub)* *(55k stars)*
 
 ## People and careers
 
@@ -228,6 +256,12 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [The update, the vent, and the disaster](https://randsinrepose.com/archives/the-update-the-vent-and-the-disaster/) - Michael Lopp on the three kinds of one-on-one. (2010)
 - [Bored people quit](https://randsinrepose.com/archives/bored-people-quit/) - Michael Lopp on noticing boredom before someone leaves. (2011)
 - [Radical Candor](https://www.radicalcandor.com/our-approach/) - Kim Scott's approach to feedback that is kind and clear.
+- [Things I've learned in 10 years as an engineering manager](https://www.jampa.dev/p/lessons-learned-after-10-years-as) - Jampa Uchoa's less obvious advice. (2026) *(577 points)*
+- [Mistakes I've made as an engineering manager](https://css-tricks.com/mistakes-ive-made-as-an-engineering-manager/) - Sarah Drasner. (2021) *(516 points)*
+- [1-on-1 questions](https://github.com/VGraupera/1on1-questions) - A very long list to choose from. *(GitHub)* *(1,030 points)*
+- [Things I learnt from a senior software engineer](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html) - Neil Kakkar after a year at the next desk. (2019) *(849 points)*
+- [How I find problems to solve as a staff engineer](https://lalitm.com/post/find-problems-staff-engineer/) - Lalit Maganti on listening widely. (2026) *(591 points)*
+- [Why I ignore the spotlight as a staff engineer](https://lalitm.com/software-engineering-outside-the-spotlight/) - Lalit Maganti on long-term care for one system. (2025) *(547 points)*
 
 ## Team structure and platforms
 
@@ -252,6 +286,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [The 37signals guide to internal communication](https://basecamp.com/guides/how-we-communicate) - Short rules for writing, meetings and chat.
 - [Design docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) - Malte Ubl on what goes into a design document and when to skip it. (2020)
 - [Painless functional specifications](https://www.joelonsoftware.com/2000/10/02/painless-functional-specifications-part-1-why-bother/) - Joel Spolsky on why writing it down first saves time. (2000)
+- [High-documentation, low-meeting work culture](https://www.tremendous.com/blog/the-perks-of-a-high-documentation-low-meeting-work-culture/) - How the company Tremendous works. (2022) *(841 points)*
 
 ## Measuring engineering
 
@@ -271,6 +306,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Trunk Based Development](https://trunkbaseddevelopment.com/) - Paul Hammant's site on working in one main branch.
 - [Patterns for managing source code branches](https://martinfowler.com/articles/branching-patterns.html) - Martin Fowler compares the options.
 - [Feature toggles](https://martinfowler.com/articles/feature-toggles.html) - Pete Hodgson on the types of flag and the cost of keeping them.
+- [How to make your code reviewer fall in love with you](https://mtlynch.io/code-review-love/) - Michael Lynch's advice for authors. (2020) *(472 points)*
+- [Software testing anti-patterns](https://blog.codepipes.com/testing/software-testing-antipatterns.html) - Common ways that test suites go wrong. (2018) *(465 points)*
 
 ## Architecture
 
@@ -285,6 +322,18 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Microservices patterns](https://microservices.io/patterns/) - Chris Richardson's catalogue of patterns.
 - [The Scale Cube](https://akfpartners.com/growth-blog/scale-cube) - AKF Partners' model of three ways to scale a system. *(consultancy)*
 - [Azure Well-Architected](https://learn.microsoft.com/en-us/azure/well-architected/) and [Google Cloud Well-Architected](https://docs.cloud.google.com/architecture/framework) - The same kind of review for the other two large clouds.
+- [Everything I know about good system design](https://www.seangoedecke.com/good-system-design/) - Sean Goedecke argues for simple, well known parts. (2025) *(957 points)*
+- [Systems design for advanced beginners](https://robertheaton.com/2020/04/06/systems-design-for-advanced-beginners/) - Robert Heaton explains a whole system in plain language. (2020) *(945 points)*
+- [Software Architecture Guide](https://martinfowler.com/architecture/) - Martin Fowler on what architecture is and why it matters. *(803 points)*
+- [Learning software architecture](https://matklad.github.io/2026/05/12/software-architecture.html) - Alex Kladov on how people really learn it. (2026) *(612 points)*
+- [Software architecture is overrated](https://blog.pragmaticengineer.com/software-architecture-is-overrated/) - Gergely Orosz on clear and simple design at large companies. (2019) *(608 points)*
+- [You want modules, not microservices](http://blogs.newardassociates.com/blog/2023/you-want-modules-not-microservices.html) - Ted Neward. (2023) *(1,073 points)*
+- [Don't start with microservices](https://arnoldgalovics.com/microservices-in-production/) - Arnold Galovics on what they cost in production. (2021) *(1,230 points)*
+- ["Let's use Kubernetes!" Now you have 8 problems](https://pythonspeed.com/articles/dont-need-kubernetes/) - Itamar Turner-Trauring on small teams. (2020) *(719 points)*
+- [System Design 101](https://github.com/ByteByteGoHq/system-design-101) - Large systems explained with pictures. *(GitHub)* *(92k stars)*
+- [System Design](https://github.com/karanpratapsingh/system-design) - Karan Pratap Singh's free course. *(GitHub)* *(48k stars)*
+- [Awesome Design Patterns](https://github.com/DovAmir/awesome-design-patterns) - Patterns for software and architecture. *(GitHub)* *(50k stars)*
+- [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines) - A base for your own API standard. *(GitHub)* *(23k stars)*
 
 ## Data
 
@@ -293,6 +342,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Use The Index, Luke](https://use-the-index-luke.com/) - A free book on SQL indexes, the first thing to check when a database is slow.
 - [Don't Do This](https://wiki.postgresql.org/wiki/Don't_Do_This) - Common Postgres mistakes, from the Postgres wiki.
 - [Database of Databases](https://dbdb.io/) - Carnegie Mellon University's encyclopedia of database systems.
+- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) - A free 12-week course. *(GitHub)* *(48k stars)*
 
 ## Engineering case studies
 
@@ -304,6 +354,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Sharding Postgres at Notion](https://www.notion.com/blog/sharding-postgres-at-notion) - What Notion learned from the same kind of project. (2021)
 - [Building services at Airbnb, part 3](https://medium.com/airbnb-engineering/building-services-at-airbnb-part-3-ac6d4972fc2d) - Resilience built into the standard service platform. *(Medium)* (2020)
 - [Amazon Builders' Library](https://aws.amazon.com/builders-library/) - Senior engineers at Amazon explain how they build and run systems.
+- [We're leaving Kubernetes](https://ona.com/stories/we-are-leaving-kubernetes) - Gitpod, now Ona, after six years at scale. *(vendor)* (2024) *(517 points)*
+- [Kubernetes failure stories](https://k8s.af) - A collection of public incidents. *(545 points)*
 
 ## Technical debt and rewrites
 
@@ -319,6 +371,10 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Managing technical quality in a codebase](https://lethain.com/managing-technical-quality/) - Will Larson on what to try first, before a large quality program. (2020)
 - [Patterns of legacy displacement](https://martinfowler.com/articles/patterns-legacy-displacement/) - Ways to replace an old system safely.
 - [Bottlenecks of scaleups](https://martinfowler.com/articles/bottlenecks-of-scaleups/) - Problems that growing companies share, including technical debt.
+- [A taxonomy of tech debt](https://www.riotgames.com/en/news/taxonomy-tech-debt) - Bill Clark of Riot Games on scoring debt by impact, cost to fix and spread. (2018) *(711 points)*
+- [Technical debt as a lack of understanding](https://daverupert.com/2020/11/technical-debt-as-a-lack-of-understanding/) - Dave Rupert. (2020) *(661 points)*
+- [How to improve a legacy codebase](https://jacquesmattheij.com/improving-a-legacy-codebase/) - Jacques Mattheij's steps for taking over old code. (2017) *(653 points)*
+- [Machine learning: the high interest credit card of technical debt](https://research.google/pubs/machine-learning-the-high-interest-credit-card-of-technical-debt/) - A Google paper that applies to many AI products. (2014) *(576 points)*
 
 ## Reliability and incidents
 
@@ -334,6 +390,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Increment: On-Call](https://increment.com/on-call/) - A magazine issue about being on call.
 - [Cloudflare outage, November 2025](https://blog.cloudflare.com/18-november-2025-outage/) - A clear public postmortem to learn from. (2025)
 - [GitLab database outage, January 2017](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/) - Read this, then test your own backups. (2017)
+- [Roblox return to service](https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021) - A detailed report on a 73-hour outage. (2022) *(687 points)*
+- [DevOps Exercises](https://github.com/bregman-arie/devops-exercises) - Questions and exercises for training and interviews. *(GitHub)* *(87k stars)*
 
 ## Security and compliance
 
@@ -351,6 +409,10 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [OWASP Cheat Sheets](https://cheatsheetseries.owasp.org/) - Short, practical answers for developers.
 - [CIS Controls](https://www.cisecurity.org/controls) - Security measures in order of priority.
 - [GDPR text](https://gdpr-info.eu/) - The full law, arranged so that you can find an article quickly.
+- [The xz backdoor](https://www.openwall.com/lists/oss-security/2024/03/29/4) - The email that revealed a planted backdoor in a common open source library. (2024) *(4,549 points)*
+- [TanStack npm supply-chain compromise](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem) - A postmortem worth comparing with your own build process. (2026) *(1,097 points)*
+- [Cloudflare's Thanksgiving 2023 security incident](https://blog.cloudflare.com/thanksgiving-2023-security-incident/) - What a good public security report looks like. (2024) *(643 points)*
+- [SOC 2: the screenshots will continue until security improves](https://fly.io/blog/soc2-the-screenshots-will-continue-until-security-improves/) - Fly.io on what SOC 2 is really like. Funny and useful. (2022) *(546 points)*
 
 ## Accessibility and open source
 
@@ -372,6 +434,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Navigating the high cost of AI compute](https://a16z.com/navigating-the-high-cost-of-ai-compute/) - Andreessen Horowitz on where AI compute money goes. Prices are out of date. *(investor)* (2023)
 - [The new business of AI](https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/) - Why AI products often have lower margins than normal software. *(investor)* (2020)
 - [Last Week in AWS](https://www.lastweekinaws.com/) - Corey Quinn's newsletter on AWS news and AWS bills.
+- [How I got pwned by my cloud costs](https://www.troyhunt.com/how-i-got-pwned-by-my-cloud-costs/) - Troy Hunt on a small setting with a large bill. Check your own alerts afterwards. (2022) *(1,398 points)*
+- [Data egress pricing](https://getdeploying.com/reference/data-egress) - What cloud providers charge for data leaving their network, side by side. *(485 points)*
 
 ## Technical due diligence
 
@@ -840,6 +904,14 @@ No certificate is required to be a CTO. They are most useful for closing a gap i
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - Reliability resources. *(GitHub)*
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - A large list of agents. *(GitHub)*
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Check each server before you use it. *(GitHub)*
+- [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Free software that you can host yourself. *(GitHub)* *(350k stars)*
+- [Developer Roadmap](https://github.com/nilbuild/developer-roadmap) - Learning paths for your engineers. *(GitHub)* *(375k stars)*
+- [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know) - Core technical reading. *(GitHub)* *(101k stars)*
+- [Hacker Laws](https://github.com/dwmkerr/hacker-laws) - Conway's Law, Brooks' Law and many others, explained briefly. *(GitHub)* *(28k stars)*
+- [Papers We Love](https://github.com/papers-we-love/papers-we-love) - Computer science papers, with local reading groups. *(GitHub)* *(113k stars)*
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - More than 100 example apps to learn from. *(GitHub)* *(149k stars)*
+- [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) - Resources for Claude Code. *(GitHub)* *(61k stars)*
+- [Awesome Copilot](https://github.com/github/awesome-copilot) - Instructions and agents for GitHub Copilot. *(GitHub)* *(42k stars)*
 
 ## Contributing
 

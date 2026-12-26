@@ -173,3 +173,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 ## Contributing
 
 Suggest a link by opening an issue or a pull request. Say in one sentence what a CTO will learn from it. Mark vendor, investor, consultancy and paid content.
+
+## License
+
+[CC0 1.0](LICENSE). You can copy, change and share this list without asking. The linked pages keep their own licenses.

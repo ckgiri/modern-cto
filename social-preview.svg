@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <title>Modern CTO: a curated list for CTOs and engineering leaders</title>
+  <rect width="1280" height="640" fill="#12372A"/>
+  <rect x="760" width="520" height="640" fill="#F4EFE3"/>
+  <g fill="#F4EFE3">
+    <text x="80" y="236" font-size="112" font-weight="700" letter-spacing="-3">Modern</text>
+    <text x="80" y="346" font-size="112" font-weight="700" letter-spacing="-3">CTO</text>
+    <text x="82" y="426" font-size="33">A curated reading list and toolbox for</text>
+    <text x="82" y="470" font-size="33">running technology in the age of AI</text>
+  </g>
+  <text x="82" y="560" font-size="26" fill="#E9B44C">github.com/ckgiri/modern-cto</text>
+  <g font-size="34" font-weight="600" fill="#12372A">
+    <text x="820" y="122">Strategy</text>
+    <text x="820" y="194">AI in engineering teams</text>
+    <text x="820" y="266">Hiring and people</text>
+    <text x="820" y="338">Architecture</text>
+    <text x="820" y="410">Security and cost</text>
+    <text x="820" y="482">Tools and certifications</text>
+    <text x="820" y="554">Books and podcasts</text>
+  </g>
+  <g stroke="#12372A" stroke-opacity=".22" stroke-width="2">
+    <path d="M820 146H1220M820 218H1220M820 290H1220M820 362H1220M820 434H1220M820 506H1220"/>
+  </g>
+</svg>

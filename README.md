@@ -1,6 +1,6 @@
 # Modern CTO
 
-A curated list of articles, guides, talks, books, tools and certifications for CTOs and engineering leaders, with a focus on running a team in the age of AI.
+A curated list of articles, guides, talks, books, podcasts, tools and certifications for CTOs and engineering leaders, with a focus on running a team in the age of AI.
 
 Every link has a short note, so you can decide if it is worth your time before you open it. A year in brackets shows when an article came out. Sources with something to sell are marked *(vendor)*, *(investor)* or *(consultancy)*.
 
@@ -76,7 +76,19 @@ Every link has a short note, so you can decide if it is worth your time before y
   - [Architecture and process certifications](#architecture-and-process-certifications)
 - [Talks and videos](#talks-and-videos)
 - [Books](#books)
-- [Newsletters, blogs and podcasts](#newsletters-blogs-and-podcasts)
+  - [The CTO job and strategy](#the-cto-job-and-strategy)
+  - [Leading people](#leading-people)
+  - [Delivery and organization](#delivery-and-organization)
+  - [Architecture and engineering](#architecture-and-engineering)
+  - [Books on AI](#books-on-ai)
+  - [Reliability, security and cost](#reliability-security-and-cost)
+  - [Product and customers](#product-and-customers)
+- [Podcasts](#podcasts)
+  - [CTOs and engineering leaders](#ctos-and-engineering-leaders)
+  - [Podcasts on AI](#podcasts-on-ai)
+  - [Engineering, operations and security](#engineering-operations-and-security)
+  - [Business and product](#business-and-product)
+- [Newsletters and blogs](#newsletters-and-blogs)
 - [Communities](#communities)
 - [More lists](#more-lists)
 
@@ -669,24 +681,133 @@ No certificate is required to be a CTO. They are most useful for closing a gap i
 
 ## Books
 
-- [Accelerate](https://itrevolution.com/product/accelerate/) - Nicole Forsgren, Jez Humble and Gene Kim. The research behind the DORA metrics.
-- [An Elegant Puzzle](https://stripe.press/book/an-elegant-puzzle) - Will Larson. Practical systems for engineering managers.
-- [Team Topologies](https://teamtopologies.com/book) - Matthew Skelton and Manuel Pais. How to organize teams for steady delivery.
-- [Designing Data-Intensive Applications](https://dataintensive.net/) - Martin Kleppmann. How databases and distributed systems work.
-- [Software Engineering at Google](https://abseil.io/resources/swe-book) - Free to read online. How Google keeps a huge codebase healthy.
-- [Staff Engineer](https://staffeng.com/book) - Will Larson. Technical leadership without managing people.
-- [Release It!](https://pragprog.com/titles/mnee2/release-it-second-edition/) - Michael Nygard. Designing software that survives real production.
-- [Become an Effective Software Engineering Manager](https://pragprog.com/titles/jsengman/become-an-effective-software-engineering-manager/) - James Stanier. A practical first book for new managers.
-- [Resilient Management](https://resilient-management.com/) - Lara Hogan. A short book for new managers in tech.
-- [Radical Candor](https://www.radicalcandor.com/the-book/) - Kim Scott. Honest feedback without cruelty.
-- [Empowered](https://www.svpg.com/books/empowered-ordinary-people-extraordinary-products/) - Marty Cagan and Chris Jones. Product teams that solve problems.
+### The CTO job and strategy
 
-## Newsletters, blogs and podcasts
+- [The Architect Elevator books](https://architectelevator.com/book/) - Gregor Hohpe. Connecting the engine room with the executive floor.
+- [High Output Management](https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove/) - Andrew Grove. How Intel's CEO thought about a manager's results.
+- [Startup CTO's Handbook](https://github.com/ZachGoldberg/Startup-CTO-Handbook) - Zach Goldberg. Free to read on GitHub.
+- [Think Like a CTO](https://www.manning.com/books/think-like-a-cto) - Alan Williamson. Advice from experienced CTOs on crises, teams and vision.
+- [Working Backwards](https://workingbackwards.com/) - Colin Bryar and Bill Carr. How Amazon plans, writes and decides.
+
+### Leading people
+
+- [An Elegant Puzzle](https://stripe.press/book/an-elegant-puzzle) - Will Larson. Practical systems for engineering managers.
+- [Become an Effective Software Engineering Manager](https://pragprog.com/titles/jsengman/become-an-effective-software-engineering-manager/) - James Stanier. A practical first book for new managers.
+- [The Five Dysfunctions of a Team](https://www.tablegroup.com/product/dysfunctions/) - Patrick Lencioni. A short story about a leadership team that does not work.
+- [The Making of a Manager](https://www.juliezhuo.com/book/manager.html) - Julie Zhuo. For the first years as a manager.
+- [Radical Candor](https://www.radicalcandor.com/the-book/) - Kim Scott. Honest feedback without cruelty.
+- [Resilient Management](https://resilient-management.com/) - Lara Hogan. A short book for new managers in tech.
+- [The Software Engineer's Guidebook](https://www.engguidebook.com/) - Gergely Orosz. Careers from developer to principal engineer.
+- [Staff Engineer](https://staffeng.com/book) - Will Larson. Technical leadership without managing people.
+- [The Staff Engineer's Path](https://www.noidea.dog/staff) - Tanya Reilly. How senior engineers lead without managing.
+
+### Delivery and organization
+
+- [Accelerate](https://itrevolution.com/product/accelerate/) - Nicole Forsgren, Jez Humble and Gene Kim. The research behind the DORA metrics.
+- [Architecture for Flow](https://architectureforflow.com/) - Combines Wardley Mapping, domain-driven design and Team Topologies.
+- [The DevOps Handbook](https://itrevolution.com/product/the-devops-handbook-second-edition/) - Gene Kim and others. The practical partner to The Phoenix Project.
+- [Investments Unlimited](https://itrevolution.com/product/investments-unlimited/) - A novel about audits, compliance and security in software teams.
+- [Making Work Visible](https://itrevolution.com/product/making-work-visible/) - Dominica DeGrandis. Finding out where the time goes.
+- [The Mythical Man-Month](https://www.informit.com/store/mythical-man-month-essays-on-software-engineering-anniversary-9780201835953) - Fred Brooks. Why adding people to a late project makes it later.
+- [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) - Gene Kim, Kevin Behr and George Spafford. A novel to give to your CEO.
+- [Project to Product](https://itrevolution.com/product/project-to-product/) - Mik Kersten. Moving from project budgets to lasting product teams.
+- [Team Topologies](https://teamtopologies.com/book) - Matthew Skelton and Manuel Pais. How to organize teams for steady delivery.
+- [The Unicorn Project](https://itrevolution.com/product/the-unicorn-project/) - Gene Kim. The same story as The Phoenix Project, seen by developers.
+- [Wiring the Winning Organization](https://itrevolution.com/product/wiring-the-winning-organization/) - Gene Kim and Steven Spear. Why some organizations solve problems faster.
+
+### Architecture and engineering
+
+- [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/book.php) - John Ousterhout. A short book about keeping code simple.
+- [Building Evolutionary Architectures](https://evolutionaryarchitecture.com/) - Neal Ford, Rebecca Parsons, Patrick Kua and Pramod Sadalage. Systems that can keep changing.
+- [Building Microservices](https://samnewman.io/books/building_microservices_2nd_edition/) - Sam Newman. Includes when not to use them.
+- [Designing Data-Intensive Applications](https://dataintensive.net/) - Martin Kleppmann. How databases and distributed systems work.
+- [Domain-Driven Design](https://www.informit.com/store/domain-driven-design-tackling-complexity-in-the-heart-9780321125217) - Eric Evans. The original book on matching software to the business.
+- [Facilitating Software Architecture](https://facilitatingsoftwarearchitecture.com/) - Andrew Harmel-Law. Letting teams make architecture decisions.
+- [Fundamentals of Software Architecture](https://fundamentalsofsoftwarearchitecture.com/) - Mark Richards and Neal Ford. A good first architecture book.
+- [Modern Software Engineering](https://www.informit.com/store/modern-software-engineering-doing-what-works-to-build-9780137314911) - David Farley. Learning quickly and managing complexity.
+- [Monolith to Microservices](https://samnewman.io/books/monolith-to-microservices/) - Sam Newman. How to split a system step by step.
+- [The Pragmatic Programmer](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) - David Thomas and Andrew Hunt. Still a good gift for a new engineer.
+- [Release It!](https://pragprog.com/titles/mnee2/release-it-second-edition/) - Michael Nygard. Designing software that survives real production.
+- [Software Engineering at Google](https://abseil.io/resources/swe-book) - Free to read online. How Google keeps a huge codebase healthy.
+
+### Books on AI
+
+- [AI Agents in Action](https://www.manning.com/books/ai-agents-in-action) - Micheal Lanham. Building agents, with code.
+- [Build a Large Language Model (From Scratch)](https://www.manning.com/books/build-a-large-language-model-from-scratch) - Sebastian Raschka. The best way to see that it is not magic.
+- [Chip Huyen's books](https://huyenchip.com/books/) - Includes AI Engineering and Designing Machine Learning Systems.
+- [Co-Intelligence](https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/) - Ethan Mollick. Working with AI, for the whole leadership team.
+- [Vibe Coding](https://itrevolution.com/product/vibe-coding-book/) - Gene Kim and Steve Yegge. Building production software with AI agents.
+
+### Reliability, security and cost
+
+- [Cloud FinOps](https://www.finops.org/community/finops-book/) - J.R. Storment and Mike Fuller. The standard book on cloud cost.
+- [Observability Engineering](https://www.honeycomb.io/observability-engineering-oreilly-book) - Charity Majors, Liz Fong-Jones, George Miranda and Austin Parker. *(vendor)*
+- [Security Engineering](https://www.cl.cam.ac.uk/archive/rja14/book.html) - Ross Anderson. Large, deep and readable.
+
+### Product and customers
+
+- [Continuous Discovery Habits](https://www.producttalk.org/continuous-discovery-habits/) - Teresa Torres. Talking to customers every week.
+- [Empowered](https://www.svpg.com/books/empowered-ordinary-people-extraordinary-products/) - Marty Cagan and Chris Jones. Product teams that solve problems.
+- [Inspired](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) - Marty Cagan. How strong product teams work.
+- [The Mom Test](https://www.momtestbook.com/) - Rob Fitzpatrick. Asking questions that get honest answers.
+- [Transformed](https://www.svpg.com/books/transformed-moving-to-the-product-operating-model/) - Marty Cagan. Changing a whole company to work this way.
+
+## Podcasts
+
+### CTOs and engineering leaders
+
+- [alphalist CTO Podcast](https://alphalist.com/podcast) - Tobias Schlottke talks with CTOs about leadership and technology.
+- [CTO Connection](https://ctoconnection.com/podcast) - Interviews with engineering leaders.
+- [Dev Interrupted](https://linearb.io/dev-interrupted/podcasts) - LinearB's show for engineering leaders. *(vendor)*
+- [Engineering Enablement](https://getdx.com/podcast/) - Developer productivity, with leaders and researchers. *(vendor)*
+- [The Important Thing](https://randsinrepose.com/the-important-thing/) - Michael Lopp and a colleague on leadership.
+- [In Depth](https://review.firstround.com/podcast/) - First Round on growing teams and companies. *(investor)*
+- [Modern CTO](https://moderncto.io/) - Joel Beasley's weekly conversations with CTOs. This list has no connection to the podcast.
+- [The Pragmatic Engineer Podcast](https://newsletter.pragmaticengineer.com/podcast) - Gergely Orosz with experienced engineers.
+- [Soft Skills Engineering](https://softskills.audio/) - Funny and useful answers to career questions.
+- [StaffEng Podcast](https://podcast.staffeng.com/) - Technical leadership outside management.
+- [Tech Lead Journal](https://techleadjournal.dev/) - Interviews with authors and technical leaders.
+
+### Podcasts on AI
+
+- [The Cognitive Revolution](https://www.cognitiverevolution.ai/) - Nathan Labenz interviews people who build with AI.
+- [Dwarkesh Podcast](https://www.dwarkesh.com/podcast) - Long, well prepared interviews, many with AI researchers.
+- [Latent Space podcast](https://latent.space/podcasts/) - Conversations with the engineers who build AI.
+- [NVIDIA AI Podcast](https://ai-podcast.nvidia.com/) - How different industries use AI. *(vendor)*
+- [Practical AI](https://practicalai.show/) - Chris Benson and Daniel Whitenack on using AI in real work.
+- [TWIML AI Podcast](https://twimlai.com/podcast/twimlai/) - Sam Charrington on machine learning research and practice.
+
+### Engineering, operations and security
+
+- [The Changelog](https://changelog.com/podcast) - Podcast about software and open source.
+- [CoRecursive](https://corecursive.com/) - Stories behind pieces of software.
+- [Darknet Diaries](https://darknetdiaries.com/) - True stories about hacking. Good for security awareness.
+- [Google SRE Prodcast](https://sre.google/prodcast/) - Google's reliability engineers on their work. *(vendor)*
+- [Hanselminutes](https://hanselminutes.com/) - Scott Hanselman's short technology interviews.
+- [InfoQ podcasts](https://www.infoq.com/podcasts/) - Interviews with architects and team leaders.
+- [o11ycast](https://www.heavybit.com/library/podcasts/o11ycast) - About observability.
+- [Oxide and Friends](https://oxide-and-friends.transistor.fm/) - Computer history, startups and hardware.
+- [Risky Business](https://risky.biz/) - Weekly security news with clear opinions.
+- [Screaming in the Cloud](https://www.lastweekinaws.com/podcast/screaming-in-the-cloud/) - Corey Quinn on cloud computing.
+- [Security Now](https://twit.tv/shows/security-now) - Steve Gibson explains security topics in detail.
+- [Ship It Weekly](https://www.tellerstech.com/ship-it-weekly-podcast/) - DevOps, reliability and platform news.
+- [Software Engineering Daily](https://softwareengineeringdaily.com/) - Technical interviews.
+- [Software Engineering Radio](https://se-radio.net/) - Long interviews on software engineering topics.
+- [Software Misadventures](https://softwaremisadventures.com/) - The people and stories behind technology.
+- [Thoughtworks podcasts](https://www.thoughtworks.com/insights/podcasts/technology-podcasts) - Technology topics from working consultants.
+
+### Business and product
+
+- [a16z podcasts](https://a16z.com/podcasts/) - Technology and investing. *(investor)*
+- [Acquired](https://www.acquired.fm/) - Long histories of great companies and their strategy.
+- [Lenny's Podcast](https://www.lennysnewsletter.com/podcast) - Product, growth and careers.
+- [The Twenty Minute VC](https://www.thetwentyminutevc.com/) - Interviews with investors and founders. *(investor)*
+
+## Newsletters and blogs
 
 - [Refactoring](https://refactoring.fm/) - Luca Rossi's newsletter for engineering leaders.
 - [Latent Space](https://latent.space/) - Newsletter and podcast for people who build with AI.
 - [Simon Willison's Weblog](https://simonwillison.net/) - Frequent, hands-on notes about language models.
-- [The Changelog](https://changelog.com/podcast) - Podcast about software and open source.
 - [Netflix TechBlog](https://netflixtechblog.com/) - How Netflix builds its systems. *(Medium)*
 - [Airbnb Engineering](https://medium.com/airbnb-engineering) - Engineering and data science at Airbnb. *(Medium)*
 - [Pinterest Engineering](https://medium.com/pinterest-engineering) - Large scale data and machine learning. *(Medium)*
@@ -696,9 +817,6 @@ No certificate is required to be a CTO. They are most useful for closing a gap i
 - [O'Reilly Radar](https://www.oreilly.com/radar/) - Articles on where technology is going.
 - [ByteByteGo](https://blog.bytebytego.com/) - Alex Xu explains large systems with simple diagrams. *(partly paid)*
 - [Analytics Engineering Roundup](https://roundup.getdbt.com/) - Tristan Handy's newsletter on data teams.
-- [Software Engineering Radio](https://se-radio.net/) - Long interviews on software engineering topics. *(podcast)*
-- [Software Engineering Daily](https://softwareengineeringdaily.com/) - Technical interviews. *(podcast)*
-- [Thoughtworks podcasts](https://www.thoughtworks.com/insights/podcasts/technology-podcasts) - Technology topics from working consultants. *(podcast)*
 - [One Useful Thing](https://www.oneusefulthing.org/) - Ethan Mollick on what AI means for work.
 - [The Batch](https://www.deeplearning.ai/the-batch/) - Weekly AI news from DeepLearning.AI.
 - [Import AI](https://importai.substack.com/) - Jack Clark's weekly newsletter on AI research.

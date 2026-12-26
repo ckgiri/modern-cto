@@ -1,11 +1,25 @@
 # Modern CTO
 
-A curated list of articles, guides, reports and books for CTOs and engineering leaders, with a focus on running a team in the age of AI.
+A curated list of articles, guides, talks, books and tools for CTOs and engineering leaders, with a focus on running a team in the age of AI.
 
-Every link has a short note, so you can decide if it is worth your time before you open it.
+Every link has a short note, so you can decide if it is worth your time before you open it. A year in brackets shows when an article came out. Sources with something to sell are marked *(vendor)*, *(investor)* or *(consultancy)*.
+
+## Start here
+
+| Your question | Read first |
+|---|---|
+| "I am a new CTO. What is this job?" | [The reality of being a CTO](https://leaddev.com/leadership/the-reality-of-being-a-cto) |
+| "Does AI really make our engineers faster?" | [DORA's report on AI-assisted development](https://dora.dev/research/2025/dora-report/) |
+| "Can we let an agent touch our data?" | [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) |
+| "Is our AI feature good enough to ship?" | [Your AI product needs evals](https://hamel.dev/blog/posts/evals/) |
+| "We need an engineering strategy" | [Good engineering strategy is boring](https://lethain.com/good-engineering-strategy-is-boring/) |
+| "How do I explain technical debt to the CEO?" | [Is high quality software worth the cost?](https://martinfowler.com/articles/is-quality-worth-cost.html) |
+| "I have to present to the board" | [What to include in your CTO board update](https://www.swarmia.com/blog/cto-board-update/) |
+| "Which tools should we look at?" | [Tools](#tools) |
 
 ## Contents
 
+- [The CTO role](#the-cto-role)
 - [Strategy](#strategy)
 - [AI in engineering teams](#ai-in-engineering-teams)
 - [Building AI products](#building-ai-products)
@@ -15,14 +29,44 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Team structure and platforms](#team-structure-and-platforms)
 - [Measuring engineering](#measuring-engineering)
 - [Architecture](#architecture)
+- [Engineering case studies](#engineering-case-studies)
 - [Technical debt and rewrites](#technical-debt-and-rewrites)
 - [Reliability and incidents](#reliability-and-incidents)
 - [Security and compliance](#security-and-compliance)
 - [Budget and cloud cost](#budget-and-cloud-cost)
 - [Product, startups and fundraising](#product-startups-and-fundraising)
+- [Tools](#tools)
+  - [AI coding agents](#ai-coding-agents)
+  - [AI code review](#ai-code-review)
+  - [Building AI features](#building-ai-features)
+  - [Running models yourself](#running-models-yourself)
+  - [Testing and monitoring AI](#testing-and-monitoring-ai)
+  - [AI safety and security](#ai-safety-and-security)
+  - [Comparing AI models](#comparing-ai-models)
+  - [Delivery and platform](#delivery-and-platform)
+  - [Monitoring](#monitoring)
+  - [Feature flags and product data](#feature-flags-and-product-data)
+  - [Code and supply chain security](#code-and-supply-chain-security)
+  - [Cost](#cost)
+  - [Engineering metrics](#engineering-metrics)
+  - [Planning, diagrams and hiring](#planning-diagrams-and-hiring)
+- [Talks and videos](#talks-and-videos)
 - [Books](#books)
 - [Newsletters, blogs and podcasts](#newsletters-blogs-and-podcasts)
+- [Communities](#communities)
 - [More lists](#more-lists)
+
+## The CTO role
+
+- [The reality of being a CTO](https://leaddev.com/leadership/the-reality-of-being-a-cto) - James Stanier on why the job has less to do with engineering than most people expect. (2026)
+- [What does a CTO even do?](https://leaddev.com/career-development/what-does-a-cto-even-do) - Dee Kitchen's framework for the skills behind senior technical leadership. (2026)
+- [A first-time CTO's guide to the first year](https://www.crv.com/content/cto-advice) - What changes in the role, a 90-day plan and mistakes to avoid. *(investor)* (2026)
+- [The CTO to VP Engineering fork](https://medium.com/inside-digitalocean/the-cto-to-vp-engineering-fork-74919f9c4066) - Julia Austin on what a founding CTO can do when the team outgrows the role. *(Medium)* (2016)
+- [Maintaining confidence while scaling an engineering team](https://medium.com/@mattetti/building-confidence-as-a-cto-267e1c745552) - Matt Aimonetti after five years as CTO of Splice. *(Medium)* (2018)
+- [A CTO and co-founder journey, part 3: scale phase](https://benorama.medium.com/a-cto-and-co-founder-journey-from-startup-to-scale-up-part-3-scale-phase-from-10m-to-20-m-arr-780cbe710ef8) - Benoit Hediard on growing from $10M to more than $20M in yearly revenue. *(Medium)* (2026)
+- [Advice from First Round's CTO Unconference](https://review.firstround.com/the-best-advice-we-overheard-at-first-rounds-cto-unconference/) - Tactics collected from a meeting of more than 160 technical leaders. *(investor)* (2017)
+- [What to include in your CTO board update](https://www.swarmia.com/blog/cto-board-update/) - How to present engineering as risk and investment. *(vendor)* (2026)
+- [Elevating tech leadership in the boardroom](https://www.deloitte.com/us/en/insights/topics/leadership/elevating-tech-leadership-in-the-boardroom.html) - Deloitte on better conversations between boards and technology leaders. *(consultancy)* (2024)
 
 ## Strategy
 
@@ -31,6 +75,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Crafting Engineering Strategy](https://craftingengstrategy.com/) - Will Larson's website for his book on the subject.
 - [Choose Boring Technology](https://mcfunley.com/choose-boring-technology) - Dan McKinley on why a company can afford only a few new technologies at a time.
 - [Technology Radar](https://www.thoughtworks.com/radar) - Thoughtworks' regular opinion on which tools to adopt, try or avoid.
+- [Questions for a new technology](https://kellanem.com/notes/new-tech) - Kellan Elliott-McCrea, former CTO of Etsy, on what to ask before you add something to the stack. (2019)
+- [Run less software](https://www.intercom.com/blog/run-less-software/) - Why Intercom keeps its technology stack small. (2018)
 
 ## AI in engineering teams
 
@@ -45,6 +91,11 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Inside AI-pilled engineering teams](https://www.bvp.com/atlas/inside-ai-pilled-engineering-teams-five-lessons-for-scaling-without-losing-the-plot) - Five lessons collected by Bessemer. *(investor)*
 - [How AI will shape software engineering in 2026](https://leaddev.com/ai/how-ai-will-shape-engineering-in-2026) - LeadDev's outlook for engineering leaders.
 - [AGENTS.md](https://agents.md/) - A simple file format for giving coding agents instructions about your project.
+- [What changes for engineering managers when engineers have agents](https://codeaholicguy.substack.com/p/what-changes-for-engineering-managers) - Hoang Nguyen on what fills the time when coordination work shrinks. (2026)
+- [Three AI rollout moves that worked and three that didn't](https://patrickschaber.substack.com/p/three-ai-rollout-moves-that-worked) - Patrick Schaber's report from one engineering team. (2026)
+- [Leading effective engineering teams in the age of GenAI](https://addyo.substack.com/p/leading-effective-engineering-teams-c9b) - Addy Osmani's guide for engineering leaders. (2025)
+- [Building AI-enabled engineering, product and design teams](https://forgent.medium.com/building-ai-enabled-engineering-product-design-teams-in-2026-8587e568c0cf) - Leo Wossnig, CTO of Forgent AI, on changing how the whole team works. *(Medium)* (2026)
+- [Agentic SDLC reading list](https://medium.com/data-science-collective/agentic-sdlc-strategic-reading-list-for-ctos-tech-leads-and-engineers-in-h1-2026-29fe06630e72) - Alex Honchar's reading list for CTOs, tech leads and engineers. *(Medium)* (2026)
 
 ## Building AI products
 
@@ -72,6 +123,9 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [How GenAI is reshaping tech hiring](https://newsletter.pragmaticengineer.com/p/how-genai-changes-tech-hiring) - The Pragmatic Engineer on CVs, interviews and cheating tools. *(partly paid)*
 - [How hard is it to cheat with ChatGPT in interviews?](https://interviewing.io/blog/how-hard-is-it-to-cheat-with-chatgpt-in-technical-interviews) - An experiment by interviewing.io. *(vendor)*
 - [Sizing engineering teams](https://lethain.com/sizing-engineering-teams/) - Will Larson on how many people a team and a manager need.
+- [How to reshape developer hiring for the AI era](https://builtin.com/articles/developer-hiring-process-ai-era) - Art Hu on evaluating and onboarding engineers now. (2025)
+- [Make stronger offers to engineering candidates](https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes/) - Adil Ajmal on getting good candidates to say yes. *(investor)* (2017)
+- [So you want to hire a forward deployed engineer](https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/) - First Round on a role that works closely with customers. *(investor)* (2026)
 
 ## People and careers
 
@@ -80,6 +134,13 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Staff Engineer guides](https://staffeng.com/guides/) - Will Larson on senior technical roles outside management.
 - [Don't call yourself a programmer](https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/) - Patrick McKenzie on how businesses value engineering work.
 - [GitLab engineering handbook](https://handbook.gitlab.com/handbook/engineering/) - How a large remote engineering department describes its own work in public.
+- [Advice for a new manager](https://kellanem.com/notes/advice-for-a-new-manager) - Kellan Elliott-McCrea answers an engineer who has just become a director. (2018)
+- [The senior shift](https://skamille.medium.com/the-senior-shift-315f56b79d5) - Camille Fournier on why impact starts to matter more than ability. *(Medium)* (2022)
+- [One-on-ones for managers of managers](https://medium.com/@despot.jakimovski/one-on-ones-for-engineering-manager-of-managers-acf90dc1832f) - Despot Jakimovski on how these meetings change at the next level. *(Medium)* (2022)
+- [The art of saying no as an engineering manager](https://medium.com/@leonst/the-art-of-saying-no-as-an-engineering-manager-5aa469b1f8fd) - Leonard Stellbrink. *(Medium)* (2024)
+- [Lessons from three years as a team lead](https://medium.com/@kei178/lessons-from-3-years-as-an-engineering-team-lead-b262a4b49306) - Keisuke Inaba, from a remote startup. *(Medium)* (2025)
+- [Being Glue](https://www.noidea.dog/glue) - Tanya Reilly on the work that holds a team together and often goes unrewarded.
+- [On being a senior engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) - John Allspaw on what maturity looks like in engineering. (2012)
 
 ## Team structure and platforms
 
@@ -88,6 +149,11 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Mind the platform execution gap](https://martinfowler.com/articles/platform-prerequisites.html) - What you need in place before you start a platform team.
 - [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) - What an internal platform is and what it should offer.
 - [What is platform engineering?](https://platformengineering.org/blog/what-is-platform-engineering) - An introduction from the platform engineering community.
+- [Structural lessons in engineering management](https://skamille.medium.com/structural-lessons-in-engineering-management-f32b5ffaa1aa) - Camille Fournier on fitting the structure to your people. *(Medium)* (2022)
+- [Spotify's failed squad goals](https://www.jeremiahlee.com/posts/failed-squad-goals/) - Jeremiah Lee on why you should not copy the "Spotify model". (2020)
+- [Full cycle developers at Netflix](https://netflixtechblog.com/full-cycle-developers-at-netflix-a08c31f83249) - How teams at Netflix came to operate what they build. *(Medium)* (2018)
+- [Give away your Legos](https://review.firstround.com/give-away-your-legos-and-other-commandments-for-scaling-startups/) - Molly Graham on handing over work as a company grows. *(investor)* (2015)
+- [How Instagram's engineering team grew from 0 to 300](https://review.firstround.com/how-instagram-co-founder-mike-krieger-took-its-engineering-org-from-0-to-300-people/) - An interview with co-founder Mike Krieger. *(investor)* (2017)
 
 ## Measuring engineering
 
@@ -95,6 +161,8 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [DORA capabilities](https://dora.dev/capabilities/) - Practices that DORA's research links to better delivery.
 - [Measuring developer productivity? A response to McKinsey](https://newsletter.pragmaticengineer.com/p/measuring-developer-productivity) - Gergely Orosz and Kent Beck on what goes wrong when you measure effort.
 - [Stack Overflow Developer Survey 2025](https://survey.stackoverflow.co/2025/) - What developers use and what they think of it, including AI tools.
+- [The SPACE of developer productivity](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/) - A research paper on why one number cannot measure developers. (2021)
+- [My software estimation technique](https://jacobian.org/2021/may/25/my-estimation-technique/) - Jacob Kaplan-Moss on estimating with an honest range. (2021)
 
 ## Architecture
 
@@ -105,6 +173,17 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - A free course on designing large systems. *(GitHub)*
 - [CNCF Landscape](https://landscape.cncf.io/) - A map of cloud native tools. Good for finding options, and too large to read.
 
+## Engineering case studies
+
+- [Deconstructing the monolith](https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity) - Shopify's move to a modular monolith.
+- [Goodbye microservices](https://www.twilio.com/en-us/blog/developers/best-practices/goodbye-microservices) - Why Segment went back to a single service.
+- [Domain-oriented microservice architecture](https://www.uber.com/blog/microservice-architecture/) - How Uber grouped its many services into larger parts.
+- [Online migrations at scale](https://stripe.com/blog/online-migrations) - How Stripe moves live data without stopping the product. (2017)
+- [How Figma's databases team lived to tell the scale](https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/) - Nine months of splitting Postgres across servers. (2024)
+- [Sharding Postgres at Notion](https://www.notion.com/blog/sharding-postgres-at-notion) - What Notion learned from the same kind of project. (2021)
+- [Building services at Airbnb, part 3](https://medium.com/airbnb-engineering/building-services-at-airbnb-part-3-ac6d4972fc2d) - Resilience built into the standard service platform. *(Medium)* (2020)
+- [Amazon Builders' Library](https://aws.amazon.com/builders-library/) - Senior engineers at Amazon explain how they build and run systems.
+
 ## Technical debt and rewrites
 
 - [Is high quality software worth the cost?](https://martinfowler.com/articles/is-quality-worth-cost.html) - Martin Fowler's answer for the person who controls the budget.
@@ -112,6 +191,9 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html) - How to replace an old system in small steps.
 - [Things you should never do, part I](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) - Joel Spolsky's classic argument against rewriting from scratch.
 - [Digg's v4 launch](https://lethain.com/digg-v4/) - Will Larson tells the inside story of a rewrite that went badly.
+- [Managing technical debt: building habits](https://medium.com/expedia-group-tech/managing-technical-debt-building-habits-for-long-term-agility-718aa84831e0) - Expedia Group's method, with 10 to 15% of each sprint kept for debt. *(Medium)* (2026)
+- [Dealing with tech debt in growth stage startups](https://medium.com/@rvprabhu/dealing-with-tech-debt-in-growth-stage-startups-552db1f5923c) - Raghavendra Prabhu on a separate budget for debt. *(Medium)* (2020)
+- [How to make technical debt everyone's priority](https://medium.com/hacking-talent/how-to-make-technical-debt-everyones-priority-316b28e619e3) - Beamery on using evidence and goals to win time for it. *(Medium)* (2022)
 
 ## Reliability and incidents
 
@@ -131,6 +213,7 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [SLSA](https://slsa.dev/) - Levels of protection for your build and release process.
 - [GDPR checklist](https://gdpr.eu/checklist/) - A first check for companies that handle personal data from the EU.
 - [Choose an open source license](https://choosealicense.com/) - GitHub's plain explanation of common licenses.
+- [Security 101 for SaaS startups](https://github.com/forter/security-101-for-saas-startups) - Practical security tips by company stage. *(GitHub)*
 
 ## Budget and cloud cost
 
@@ -150,6 +233,128 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Writing a business plan](https://sequoiacap.com/article/writing-a-business-plan) - Sequoia's short outline of what investors want to see.
 - [Scaling to $100 Million](https://www.bvp.com/atlas/scaling-to-100-million) - Bessemer's benchmarks for cloud companies at each stage. *(investor)*
 - [Guide to Raising Venture Capital](https://www.holloway.com/g/venture-capital/preview) - Holloway's detailed guide. *(preview is free)*
+- [16 startup metrics](https://a16z.com/16-startup-metrics/) - Definitions of the business numbers your CEO and investors use. *(investor)* (2015)
+- [Memos](https://sriramk.com/memos) - A collection of well-known internal memos from technology companies.
+
+## Tools
+
+Labels: **open source** means you can use the project without a paid plan, though many also sell a hosted version. Everything else is commercial. Tools are listed in alphabetical order. A place on the list is not a recommendation to buy, so compare at least two.
+
+### AI coding agents
+
+- [Aider](https://aider.chat/) - Pair programming with AI in the terminal. **open source**
+- [Claude Code](https://claude.com/product/claude-code) - Anthropic's coding agent for the terminal and editor.
+- [Codex](https://openai.com/codex/) - OpenAI's coding agent.
+- [Cursor](https://cursor.com/) - A code editor built around AI agents.
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's agent for the terminal. **open source**
+- [GitHub Copilot](https://github.com/features/copilot) - AI help in the editor, terminal and pull requests.
+- [OpenCode](https://opencode.ai/) - A coding agent that works with models from many providers. **open source**
+
+### AI code review
+
+- [CodeRabbit](https://www.coderabbit.ai/) - AI review and summaries for pull requests.
+- [Greptile](https://www.greptile.com/) - AI review that uses the whole codebase as context.
+
+### Building AI features
+
+- [AI SDK](https://ai-sdk.dev/) - A TypeScript toolkit for AI apps, from Vercel. **open source**
+- [LangGraph](https://github.com/langchain-ai/langgraph) - A framework for agents that run over many steps. **open source**
+- [LiteLLM](https://github.com/BerriAI/litellm) - One gateway for many model providers, with cost tracking. **open source**
+- [OpenRouter](https://openrouter.ai/) - One hosted API for models from many providers.
+- [pgvector](https://github.com/pgvector/pgvector) - Vector search inside Postgres, so you may not need a separate database. **open source**
+
+### Running models yourself
+
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - Runs language models on ordinary hardware. **open source**
+- [Ollama](https://ollama.com/) - The easy way to try open models on a laptop. **open source**
+- [vLLM](https://github.com/vllm-project/vllm) - Serves models to many users at once. **open source**
+
+### Testing and monitoring AI
+
+- [Braintrust](https://www.braintrust.dev/) - Evals and monitoring for AI products.
+- [Langfuse](https://github.com/langfuse/langfuse) - Traces, evals and prompt management. **open source**
+- [OpenAI Evals](https://github.com/openai/evals) - A framework and a collection of benchmarks. **open source**
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - Tests prompts and agents, and compares models. **open source**
+
+### AI safety and security
+
+- [garak](https://github.com/NVIDIA/garak) - Scans language models for weaknesses. **open source**
+- [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Adds rules around what an AI application may say or do. **open source**
+
+### Comparing AI models
+
+- [Arena](https://arena.ai/) - Rankings based on votes from users.
+- [Artificial Analysis](https://artificialanalysis.ai/) - Compares models on quality, price and speed.
+- [SWE-bench](https://www.swebench.com/) - Scores for solving real GitHub issues.
+
+### Delivery and platform
+
+- [Argo CD](https://argo-cd.readthedocs.io/en/stable/) - Deploys to Kubernetes from Git. **open source**
+- [Backstage](https://backstage.io/) - A framework for developer portals, first built at Spotify. **open source**
+- [GitHub Actions](https://github.com/features/actions) - Build, test and deploy from GitHub.
+- [OpenTofu](https://opentofu.org/) - Infrastructure as code, a fork of Terraform. **open source**
+- [Pulumi](https://www.pulumi.com/) - Infrastructure as code in ordinary programming languages. **open source**
+
+### Monitoring
+
+- [Datadog](https://www.datadoghq.com/) - Hosted monitoring for most of the stack. Watch the bill as you grow.
+- [Grafana](https://grafana.com/oss/grafana/) - Dashboards for metrics, logs and traces. **open source**
+- [Honeycomb](https://www.honeycomb.io/) - Made for asking new questions about production.
+- [Prometheus](https://prometheus.io/) - Metrics and alerts. **open source**
+- [Sentry](https://sentry.io/) - Finds errors and slow requests in your application.
+
+### Feature flags and product data
+
+- [GrowthBook](https://www.growthbook.io/) - Feature flags and experiments on your own data warehouse. **open source**
+- [Metabase](https://www.metabase.com/) - Dashboards that people outside engineering can use. **open source**
+- [OpenFeature](https://openfeature.dev/) - A standard API, so you can change your flag provider later. **open source**
+- [PostHog](https://posthog.com/) - Product analytics, session replay and flags in one place.
+- [Unleash](https://www.getunleash.io/) - Feature flags that you can host yourself. **open source**
+
+### Code and supply chain security
+
+- [Dependabot](https://github.com/dependabot) - Automatic dependency updates built into GitHub.
+- [Gitleaks](https://github.com/gitleaks/gitleaks) - Finds passwords and keys in Git. **open source**
+- [OpenSSF Scorecard](https://github.com/ossf/scorecard) - Checks the security health of open source projects. **open source**
+- [Renovate](https://docs.renovatebot.com/) - Automatic dependency updates for many platforms. **open source**
+- [Semgrep](https://semgrep.dev/) - Scans source code for security problems.
+- [Trivy](https://github.com/aquasecurity/trivy) - Scans containers, code and cloud settings. **open source**
+- [Vanta](https://www.vanta.com/) - Helps collect evidence for SOC 2, ISO 27001 and similar audits.
+- [ZAP](https://www.zaproxy.org/) - Tests running web applications for weaknesses. **open source**
+
+### Cost
+
+- [AWS Pricing Calculator](https://calculator.aws/) - Estimates before you build.
+- [Infracost](https://www.infracost.io/) - Shows the cost of an infrastructure change before you merge it.
+- [OpenCost](https://opencost.io/) - Cost of each workload in Kubernetes. **open source**
+- [Vantage](https://www.vantage.sh/) - Cost reports across several clouds.
+
+### Engineering metrics
+
+- [Apache DevLake](https://devlake.apache.org/) - Collects delivery data from your tools. **open source**
+- [DX](https://getdx.com/) - Developer surveys combined with system data.
+- [LinearB](https://linearb.io/) - Delivery metrics and workflow automation.
+- [Swarmia](https://www.swarmia.com/) - Delivery metrics and team agreements.
+
+### Planning, diagrams and hiring
+
+- [C4 model](https://c4model.com/) - A simple way to draw software architecture at four levels.
+- [CoderPad](https://coderpad.io/) - Live coding interviews.
+- [endoflife.date](https://endoflife.date/) - Shows when each version of a product loses support.
+- [Excalidraw](https://excalidraw.com/) - Quick sketches on a shared whiteboard. **open source**
+- [Levels.fyi](https://www.levels.fyi/) - Salary data by company and level.
+- [Linear](https://linear.app/) - Issue tracking and planning.
+- [Mermaid](https://mermaid.js.org/) - Diagrams written as text, next to your code. **open source**
+
+## Talks and videos
+
+- [How AI is changing the engineering leader's job](https://www.youtube.com/watch?v=2cGdwowJiSw) - Rob Zuber, CTO of CircleCI for nearly 12 years. *(YouTube)*
+- [GitHub's CTO on leadership and AI](https://www.youtube.com/watch?v=H0v6rsQWvFI) - A conversation with Vlad Fedorov. *(YouTube)*
+- [CTO to CTO: rethinking engineering teams for AI](https://www.youtube.com/watch?v=SQaa1gqJTWU) - Two technology leaders compare notes. *(YouTube)*
+- [Getting rid of LeetCode interviews](https://www.infoq.com/presentations/ai-lead-interview/) - Daniel Doubrovkine on hiring for real system design skills. *(InfoQ)* (2026)
+- [Life as a principal engineer](https://www.infoq.com/presentations/principal-engineer-role/) - Will Larson and Dan Fike on unclear, high-stakes problems. *(InfoQ)* (2025)
+- [Simple Made Easy](https://www.infoq.com/presentations/Simple-Made-Easy/) - Rich Hickey's classic talk on the difference between simple and easy. *(InfoQ)* (2011)
+- [Getting real about managing up](https://kellanem.com/slides/managing_up/) - Kellan Elliott-McCrea. *(slides)*
 
 ## Books
 
@@ -164,15 +369,31 @@ Every link has a short note, so you can decide if it is worth your time before y
 - [Latent Space](https://latent.space/) - Newsletter and podcast for people who build with AI.
 - [Simon Willison's Weblog](https://simonwillison.net/) - Frequent, hands-on notes about language models.
 - [The Changelog](https://changelog.com/podcast) - Podcast about software and open source.
+- [Netflix TechBlog](https://netflixtechblog.com/) - How Netflix builds its systems. *(Medium)*
+- [Airbnb Engineering](https://medium.com/airbnb-engineering) - Engineering and data science at Airbnb. *(Medium)*
+- [Pinterest Engineering](https://medium.com/pinterest-engineering) - Large scale data and machine learning. *(Medium)*
+- [Camille Fournier](https://skamille.medium.com/) - Essays by the author of The Manager's Path. *(Medium)*
+- [InfoQ](https://www.infoq.com/) - News, articles and conference talks for senior engineers.
+- [MIT Sloan Management Review](https://sloanreview.mit.edu/) - Management research, with much on technology. *(partly paid)*
+
+## Communities
+
+- [r/ExperiencedDevs](https://www.reddit.com/r/ExperiencedDevs/) - Questions and answers among experienced developers. *(Reddit)*
+- [r/CTO](https://www.reddit.com/r/CTO/) - A smaller group for CTOs. *(Reddit)*
+- [DEV Community](https://dev.to/) - An open blogging platform for developers.
 
 ## More lists
 
 - [Awesome CTO](https://github.com/kuchin/awesome-cto) - Dima Kuchin's well-known list, with the emphasis on startups.
 - [Awesome Engineering Team Management](https://github.com/kdeldycke/awesome-engineering-team-management) - Moving from development to management.
+- [Professional Programming](https://github.com/charlax/professional-programming) - Learning resources for software engineers. *(GitHub)*
+- [Engineer Manager](https://github.com/ryanburgess/engineer-manager) - Links for engineering managers. *(GitHub)*
+- [How They SRE](https://github.com/upgundecha/howtheysre) - How known companies run their systems. *(GitHub)*
+- [Awesome SRE](https://github.com/dastergon/awesome-sre) - Reliability resources. *(GitHub)*
 
 ## Contributing
 
-Suggest a link by opening an issue or a pull request. Say in one sentence what a CTO will learn from it. Mark vendor, investor, consultancy and paid content.
+Suggest a link by opening an issue or a pull request. Say in one sentence what a CTO will learn from it. Mark vendor, investor, consultancy and paid content. For a tool, say what it does and if it is open source.
 
 ## License
 
